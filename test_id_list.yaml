@@ -1,0 +1,9 @@
+ClientTest00001:
+  - test_pc_home.py
+  - TestPcHome
+  - test_success_pc_home
+
+ClientTest00002:
+  - test_pc_home.py
+  - TestPcHome
+  - test_success_pc_home

@@ -1,0 +1,30 @@
+{% extends "html1/index.html" %}
+{% block style %}
+    {{ super() }}
+    header {
+        background-color: DarkGray;
+    }
+{% block header %}
+
+{% block header %}
+    <div class="container">
+      <span class="report-title">{{ title|default('Test Report') }}</span>
+    </div>
+{% block header %}
+
+{% block session_metadata %}
+{% for key, value in metadata.items() %}
+  <tr>
+    <th>{{ key }}</th>
+    <td>
+      {% if value is mapping %}
+        {% for key, value in value.items() %}
+          {{ key }}: {{ value }}<br>
+        {% endfor %}
+      {% else %}
+        {{ value|urlize }}
+      {% endif %}
+    </td>
+  </tr>
+  {% endfor %}
+{% endblock %}

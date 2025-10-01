@@ -1,0 +1,9 @@
+success_data:
+  - test_info:
+      keyword: "手機"
+    test_params:
+      name: "哈哈"
+  - test_info:
+      keyword: "手沖咖啡組"
+    test_params:
+      name: "呵呵"
